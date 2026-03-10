@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluations</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="students.html">Students</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="questionnaires.html">Questionnaires</a>
+    <a href="questions.html">Questions</a>
+</nav>
+
+<div class="card">
+    <h2>Evaluations</h2>
+    <div id="evaluationMessage" class="message"></div>
+
+    <form id="evaluationForm" class="form-grid">
+        <select id="evaluationStudentId" required></select>
+        <select id="evaluationTeacherId" required></select>
+        <select id="evaluationQuestionnaireId" required></select>
+
+        <textarea id="evaluationGeneralComment" placeholder="General Comment" required></textarea>
+
+        <div id="evaluationQuestionsContainer"></div>
+
+        <div>
+            <button type="submit">Registrar evaluación</button>
+            <button type="button" class="secondary" onclick="resetEvaluationForm()">Limpiar</button>
+        </div>
+    </form>
+</div>
+
+<div class="card">
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Student</th>
+            <th>Teacher</th>
+            <th>Questionnaire</th>
+            <th>Final Score</th>
+            <th>Comment</th>
+        </tr>
+        </thead>
+        <tbody id="evaluationsTableBody"></tbody>
+    </table>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/evaluations.js"></script>
+</body>
+</html>

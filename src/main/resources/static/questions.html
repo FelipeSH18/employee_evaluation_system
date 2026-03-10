@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Questions</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="students.html">Students</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="questionnaires.html">Questionnaires</a>
+    <a href="evaluations.html">Evaluations</a>
+</nav>
+
+<div class="card">
+    <h2>Questions</h2>
+    <div id="questionMessage" class="message"></div>
+
+    <form id="questionForm" class="form-grid">
+        <input type="hidden" id="questionId">
+
+        <input id="questionStatement" placeholder="Statement" required>
+        <input id="questionOrderNumber" type="number" placeholder="Order Number" required>
+        <input id="questionMaxScore" type="number" placeholder="Max Score" required>
+
+        <select id="questionQuestionnaireId" required></select>
+
+        <div>
+            <button type="submit">Guardar</button>
+            <button type="button" class="secondary" onclick="resetQuestionForm()">Limpiar</button>
+        </div>
+    </form>
+</div>
+
+<div class="card">
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Statement</th>
+            <th>Order</th>
+            <th>Max Score</th>
+            <th>Questionnaire ID</th>
+            <th>Acciones</th>
+        </tr>
+        </thead>
+        <tbody id="questionsTableBody"></tbody>
+    </table>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/questions.js"></script>
+</body>
+</html>

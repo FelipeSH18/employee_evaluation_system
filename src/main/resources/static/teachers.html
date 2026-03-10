@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Teachers</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="students.html">Students</a>
+    <a href="questionnaires.html">Questionnaires</a>
+    <a href="questions.html">Questions</a>
+    <a href="evaluations.html">Evaluations</a>
+</nav>
+
+<div class="card">
+    <h2>Teachers</h2>
+    <div id="teacherMessage" class="message"></div>
+
+    <form id="teacherForm" class="form-grid">
+        <input type="hidden" id="teacherId">
+
+        <input id="teacherFullName" placeholder="Full Name" required>
+        <input id="teacherEmail" type="email" placeholder="Email" required>
+        <input id="teacherEmployeeNumber" placeholder="Employee Number" required>
+        <input id="teacherSubject" placeholder="Subject" required>
+
+        <select id="teacherActive">
+            <option value="true">Activo</option>
+            <option value="false">Inactivo</option>
+        </select>
+
+        <div>
+            <button type="submit">Guardar</button>
+            <button type="button" class="secondary" onclick="resetTeacherForm()">Limpiar</button>
+        </div>
+    </form>
+</div>
+
+<div class="card">
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Número</th>
+            <th>Materia</th>
+            <th>Activo</th>
+            <th>Acciones</th>
+        </tr>
+        </thead>
+        <tbody id="teachersTableBody"></tbody>
+    </table>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/teachers.js"></script>
+</body>
+</html>
